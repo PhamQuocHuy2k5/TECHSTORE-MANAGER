@@ -1,0 +1,4 @@
+TECHSTORE MANAGER V5.7.1 – SQL DEMO LOCK HOTFIX
+Fix: Session-owned exclusive SQL Server application lock acquired before JDBC transaction. Dedicated connection closes and releases the lock. Transaction/rollback and duplicate protection retained. SQL return code and error details logged. Wait up to 60s for another lock holder; no bypass.
+Run START_TECHSTORE_DEMO.bat. Close other instances before starting. On OneDrive the existing V57 local config and JDBC DLL are retained. No database reset or deletion. The 128 SKU already imported by V5.7 remain. Existing extra DEMO SKUs may change the actual totals.
+Tests performed here: Java 21 full source compile PASS; V57EnterprisePlanSelfTest 20/20 PASS; V571DemoLockSelfTest 9/9 mocked JDBC PASS. Not tested: Maven package/Windows/actual SQL Server lock and seed. Do not treat mocked test as live SQL proof.

@@ -1,0 +1,16 @@
+# Java, local data and secrets
+build/
+target/
+*.class
+config.properties
+.env
+ml/results/
+ml/models/
+*.bak
+.DS_Store
+.idea/
+.vscode/
+
+local-logs/
+native/
+config.properties.backup.*

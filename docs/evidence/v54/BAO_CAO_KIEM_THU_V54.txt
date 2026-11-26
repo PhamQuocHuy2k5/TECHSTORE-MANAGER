@@ -1,0 +1,36 @@
+TECHSTORE MANAGER V5.4 - BÁO CÁO KIỂM THỬ TRỰC TIẾP
+Thực hiện trên bản sửa dựa từ TECHSTORE_MANAGER_V53_1_PREMIUM_ARTWORK_SOURCE.zip.
+
+HẠNG MỤC ĐÃ TRIỂN KHAI:
+- Bỏ ảnh khỏi bảng sản phẩm, bảng ngoại tuyến và form tạo đơn; quản lý kho theo SKU, tên, danh mục, tồn, giá, trạng thái.
+- Tìm kiếm, lọc theo nguồn dữ liệu và tình trạng kho; KPI tính từ các dòng SQL, không dựng số thống kê giả.
+- Danh mục 128 SKU DEMO ngoại tuyến có tên, không có ảnh và chưa ghi SQL.
+- Bỏ yêu cầu ảnh trong màn hình kiểm tra dữ liệu và cảnh báo InventoryPro.
+- Có thể nhập CSV/XLSX không cần ba cột ảnh (HinhAnhURL, AnhChinh, AnhPhu); giữ tương thích với mẫu cũ.
+- Sửa form thêm/sửa để không yêu cầu URL ảnh; giữ lại các URL ảnh cũ trong DB khi sửa sản phẩm.
+- Launcher build JAR v5.4.0-warehouse-text từ mã nguồn, kiểm tra class InventoryView có trong JAR.
+
+ĐÃ CHẠY THỰC TẾ:
+- javac --release 21: PASS (biên dịch toàn bộ src/main/java).
+- V54InventorySelfTest: PASS 17/17 (bao gồm import 128 SKU không cột ảnh và quy tắc hiển thị tồn).
+- V54InventoryGuiSmoke: PASS (JTable 11 cột không ảnh, sắp xếp số có trộn DEMO, render tình trạng kho).
+- V51PremiumSelfTest: PASS 20/20.
+- V53CatalogSelfTest: PASS 10/10.
+- V36SelfTest theo yêu cầu không ảnh: PASS 28/28.
+- V33SelfTest: PASS 37 test.
+- V35SelfTest: PASS 27/27.
+- V40SelfTest: PASS 12/12.
+- V41SelfTest: PASS 24/24.
+- V3SelfTest (XLSX smoke): PASS.
+- V54ArtworkSelfTest (legacy artwork no longer shown in inventory): PASS 14 renders.
+- V54InventoryPreview: PASS: chụp màn hình Swing 1440x900 với 128 SKU DEMO, ở chế độ OFFLINE.
+
+CHƯA KIỂM CHỨNG:
+- Maven clean package / shade JAR trong môi trường này: thiếu mvn.
+- Launcher PowerShell trên Windows thực tế.
+- SQL Server JDBC và Windows Authentication trên máy người dùng.
+- Nhập Excel -> COMMIT SQL -> mở lại; CRUD, xuất kho, đơn hàng thực trên DB.
+- FlatLaf 3.5.4 trên Windows: môi trường kiểm thử ngoại tuyến không tải FlatLaf, Swing dùng fallback.
+
+KHÔNG CÓ KẾT QUẢ NÀO BỊ GHI PASS THAY CHO SQL THỰC.
+KHÔNG LÀM GIẢ TỒN KHO / GIÁ BÁN / DOANH THU CHO 128 SKU DEMO.

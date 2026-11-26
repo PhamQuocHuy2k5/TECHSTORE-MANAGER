@@ -1,0 +1,34 @@
+TECHSTORE MANAGER V5.2 PREMIUM VISUAL EDITION (CHAY THU)
+====================================================
+DAY LA MA NGUON CO GIAO DIEN JAVA SWING DUOC THIET KE LAI THAT,
+KHONG PHAI BAN FINAL DUOC NGHIEM THU TREN WINDOWS.
+
+CUU DU LIEU:
+- GIU C:\Users\Admin\TECHSTORE_MANAGER_V415, khong xoa ban cu.
+- SQL Server dang chay: TECHSTORE_MANAGER tren localhost\SQLEXPRESS, dung cau hinh da kiem chung.
+- KHONG chay script INITIALIZE_DEMO_DB, SQL setup/reset.
+
+CHAY 1 CLICK:
+1. Giai nen ZIP vao thu muc rieng.
+2. Bam 00_CHAY_PREMIUM_V52.bat.
+3. Script dong bo ma nguon vao %USERPROFILE%\TECHSTORE_MANAGER_V52_PREMIUM_LOCAL,
+   sao chep cau hinh SQL va DLL xac thuc Windows tu V415 (neu chua co),
+   build Maven clean package, kiem tra class PremiumUI, kiem tra JDBC read-only,
+   mo ung dung.
+4. Vao Quan ly san pham: mac dinh mo tab CATALOG, tab quan ly bang o ben canh.
+5. Neu chua co san pham van hanh trong SQL, catalog hien 40 HO SO THAM KHAO
+   doc tu CSV (KHONG gia ban, KHONG ton kho, KHONG giao dich gia).
+6. Vao CATALOG > Tai anh Commons (chi 4 anh ung vien co manifest nguon)
+   va duyet model/giay phep. Hoac nhap bo anh tu Excel.
+
+MA NGUON DE KIEM TRA:
+- src/main/java/vn/techstore/PremiumUI.java: giao dien rounded, vector icons.
+- src/main/java/vn/techstore/Main.java: dashboard hero, card, catalog, tabs.
+- tools/START_V52_PREMIUM.ps1: build khong dung JAR cu, khong reset SQL.
+- docs/previews: anh render tu Java offline (0 doanh thu, chi thong tin SKU nguon).
+
+CHUA HOAN THANH:
+- 250+ anh goc cua 100 SKU (KHONG DONG GOI bo anh that vao ZIP).
+- Kiem thu SQL Server/Window tren laptop.
+- Chuc nang tung module/trai nghiem toan bo chua duoc nghiem thu end-to-end.
+- 12 ho so tham khao chi la danh sach model + URL, khong phai hang kinh doanh.

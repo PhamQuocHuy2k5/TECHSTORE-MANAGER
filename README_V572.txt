@@ -1,0 +1,7 @@
+TECHSTORE MANAGER V5.7.2 | Analytics & Excel
+Kế thừa V5.7.1 SQL session lock. Chạy START_TECHSTORE_DEMO.bat; sử dụng local config V57 cũ nếu ở OneDrive. Đóng phiên bản trước. Không reset SQL.
+- Dashboard/chart center thêm biểu đồ giá vốn, quý, doanh thu theo danh mục/thương hiệu, top tồn cao (khi có nguồn kho mô phỏng). 14 khung biểu đồ tối đa khi đầy đủ dữ liệu; xuất Excel trực tiếp trên trang biểu đồ.
+- XlsxExport tạo sheet Phân tích biểu đồ với biểu đồ Excel native từ snapshot bảng xuất; các báo cáo kỳ, báo cáo AI, bảng dữ liệu có số liệu thích hợp được hưởng lợi. Giữ dữ liệu gốc. Chart summary là ảnh chụp tại thời điểm xuất, không tự tổng hợp lại nếu người dùng sửa sheet dữ liệu gốc; chỉnh bảng tổng hợp chart hoặc xuất lại.
+- UI chính giản lược nhãn DEMO thành Trình diễn 2026. Giữ phân loại nguồn, cảnh báo khi nhập dữ liệu và ghi chú xuất báo cáo, không biến dữ liệu mô phỏng thành giao dịch thật.
+- 28 file kiểm thử trong templates/kiem_thu_excel. Chỉ dùng CSDL thử nghiệm. Thêm nút import phiếu nhập thực tế vốn thiếu trong UI V5.7.1, nút xuất danh mục/thương hiệu; guard mã QA26 và M26T; đơn mô phỏng sử dụng khóa session và đối chiếu kho trước commit.
+- Kiểm thử: javac Java 21 toàn bộ main source PASS; 28 file kiểm tra bằng đúng importer PASS, 7 biểu đồ ở test nhỏ được phân tích XML và ref PASS. Báo cáo ví dụ từ bộ CSV V5.7, không lấy từ SQL máy người dùng. Không có Maven/SQL Server/Excel Windows tại môi trường kiểm tra; chưa xác minh SQL commit, giao diện thực tế và Excel mở trên Windows. Không tuyên bố PASS cho các bước này.

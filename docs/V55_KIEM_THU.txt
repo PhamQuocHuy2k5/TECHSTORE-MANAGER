@@ -1,0 +1,16 @@
+TECHSTORE MANAGER V5.5.1 — NGHIỆM THU OFFLINE (25/11/2026)
+SOURCE: V5.4 + import Excel theo từng hạng mục + demo 2026 + Java2D charts + form.
+PASS: javac --release 21 (toàn bộ production source và smoke classes, ngoại trừ DomainRulesTest vì JUnit 5 chưa cài).
+PASS: V55BulkImportSelfTest 37/37 (6 mẫu Excel, header, validation, lịch 144 đơn Jan–Dec 2026).
+PASS: V55DataVisibilitySmoke 8/8 (Xvfb, demo không tính tồn thực, empty states, danh mục).
+PASS: V54InventorySelfTest 17/17.
+PASS: V5OperationalGateSelfTest 9/9.
+PASS: V51PremiumSelfTest 20/20 (điều chỉnh kiểm tra kế thừa theo thiết kế mới: SKU DEMO hiển thị không có tồn thực).
+PASS: V53CatalogSelfTest 10/10.
+PASS: V54ArtworkSelfTest: render 14 icon/artwork via Xvfb.
+PASS: V55ChartsGuiPreview: 4 Java2D charts thực sự vẽ offline (dữ liệu fixture DEMO).
+PASS: V55ProductFormPreview: Dialog thêm sản phẩm 2 cột mở được offline.
+NOT VERIFIED: Maven clean package -- Maven chưa cài trong môi trường này.
+NOT VERIFIED: SQL Server integration real Windows; CRUD/seed nhập thật; End-to-end EXCEL/SQL, báo cáo giữ dữ liệu sau khởi động.
+NOTE: 2026-12 is FUTURE vs current date; data is explicitly DEMO. Never count simulated sales as real.
+NOTE: UI previews are offline screenshots under xvfb, no JDBC SQL data.

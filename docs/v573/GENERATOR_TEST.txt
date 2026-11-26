@@ -1,0 +1,22 @@
+PASS: 128 bundled reference SKUs
+PASS: Unique order/line keys, deterministic baskets, positive quantities and valid money
+PASS: 12,000 completed orders
+PASS: 365 days across all 12 months
+PASS: High customer diversity (3000 buyers)
+PASS: No negative SKU/month closing balances; receipts on first day precede sales
+PASS: Re-running stock calculation adds zero when inputs unchanged
+PASS: Out-of-stock, low-stock and overstock cases
+PASS: Month 1 reconciles
+PASS: Month 2 reconciles
+PASS: Month 3 reconciles
+PASS: Month 4 reconciles
+PASS: Month 5 reconciles
+PASS: Month 6 reconciles
+PASS: Month 7 reconciles
+PASS: Month 8 reconciles
+PASS: Month 9 reconciles
+PASS: Month 10 reconciles
+PASS: Month 11 reconciles
+PASS: Month 12 reconciles
+TOTAL: orders=12000 lines=32621 buyers=3000 customers=3000 categories=13 brands=13 receipts=1461 opening=113 units=69211 revenue=161177958100 cost=132079899900 gross_profit=29098058200 stock_end=5136 zero=10 low=20 high=10
+OFFLINE PLAN: 20 checks PASS; no live SQL or Windows test.

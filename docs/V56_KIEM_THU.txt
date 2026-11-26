@@ -1,0 +1,21 @@
+BÁO CÁO KIỂM THỬ V5.6 — 2026 DEMO + SCROLL
+Ngày: 25/11/2026
+
+ĐÃ CHẠY TRONG MÔI TRƯỜNG LINUX:
+- javac 21: biên dịch toàn bộ Java production source thành công.
+- V55BulkImportSelfTest: 37/37 PASS. Bao gồm mẫu Excel, validation, calendar 443 đơn / 12 tháng.
+- V56ScrollAndDemoSelfTest: 20/20 kiểm tra PASS (12 tháng, 443 đơn, giá DEMO, cuộn dọc, con lăn, cuộn ngang).
+- Workbook độc lập TECHSTORE_DEMO_2026_12_THANG_CO_DU_LIEU.xlsx: 443 đơn, 1.329 dòng chi tiết, 1.215 bản ghi mở đầu/nhập kho DEMO, 128 SKU. Có tổng hợp và 2 biểu đồ. Nội dung không phải export SQL.
+
+CHƯA KIỂM CHỨNG / KHÔNG ĐƯỢC ĐÁNH GIÁ PASS:
+- Maven clean package trong Windows vì môi trường này không có mvn/dependency cache.
+- Truy cập SQL Server trên laptop của người dùng hoặc giao dịch CREATE TABLE + INSERT demo.
+- Toàn bộ luồng import 128 SKU, 443 đơn, chứng từ nhập mô phỏng với schema SQL thật.
+- Tốc độ chạy thực tế và tương tác giao diện trong Windows/OneDrive.
+
+BẢO TOÀN DỮ LIỆU:
+- Seeding chỉ sau khi người dùng bấm xác nhận.
+- Không DELETE/DROP DB; không UPDATE hàng/tồn kinh doanh.
+- Dữ liệu tổng hợp DEMO dựa trên IsSynthetic=1 và tồn riêng Demo2026StockIn.
+- Mã đơn và phiếu nhập mô phỏng idempotent; data collisions ở đơn vận hành báo lỗi để tránh ghi đè.
+- Tháng 12/2026 là tương lai, không được công bố là kinh doanh thật.

@@ -1,0 +1,41 @@
+﻿SKU,Product,OfficialPage,ModelCheck,ReviewNote
+LT001,ASUS TUF Gaming F15 FX507VV,https://www.asus.com/laptops/for-gaming/tuf-gaming/asus-tuf-gaming-f15-2023/techspec/,FX507VV,Trang dong san pham - can xac nhan bien the va mau
+MOU001,Logitech G304 LIGHTSPEED,https://www.logitechg.com/vi-vn/shop/p/g304-lightspeed-wireless-gaming-mouse.910-005284,G304,Chon dung mau den
+MOU002,Logitech G502 X,https://www.logitechg.com/vi-vn/shop/p/g502-x-wired-lightforce,G502 X,La ban co day - KHONG phai X PLUS
+MOU003,Logitech G102 LIGHTSYNC,https://www.logitechg.com/vi-vn/shop/p/g102-lightsync-rgb-gaming-mouse.910-005802,G102,Khong dung G102 Prodigy
+MOU004,Logitech G309 LIGHTSPEED,https://www.logitechg.com/vi-vn/shop/p/g309-lightspeed-gaming-mouse,G309,Chon dung mau
+MOU005,Logitech G703 LIGHTSPEED,https://www.logitechg.com/vi-vn/shop/p/g703-hero-wireless-gaming-mouse,G703,Can xac minh ban HERO
+MOU006,Logitech G403 HERO,https://www.logitechg.com/vi-vn/shop/p/g403-hero-gaming-mouse,G403,Can xac minh ban HERO
+MOU007,Logitech G502 X LIGHTSPEED,https://www.logitechg.com/vi-vn/shop/p/g502-x-wireless-lightforce,G502 X LIGHTSPEED,Ban wireless KHONG RGB PLUS
+MOU008,Logitech G502 X PLUS,https://www.logitechg.com/vi-vn/shop/p/g502-x-plus-wireless-lightforce,G502 X PLUS,Khong lay anh G502 X co day
+RAM001,Kingston FURY Beast DDR4 16GB 3200,https://www.kingston.com/vn/memory/gaming/kingston-fury-beast-ddr4-memory,FURY Beast DDR4,Trang theo dong - chua xac minh part number 16GB
+RAM002,Kingston FURY Beast DDR4 32GB Kit 3200,https://www.kingston.com/vn/memory/gaming/kingston-fury-beast-ddr4-memory,FURY Beast DDR4,Trang theo dong - chua xac minh part number kit 32GB
+SSD001,Samsung 990 EVO Plus 1TB MZ-V9S1T0BW,https://www.samsung.com/vn/memory-storage/nvme-ssd/990-evo-plus-1tb-nvme-pcie-gen-4-mz-v9s1t0bw/,MZ-V9S1T0BW,Trang dung model 1TB - khong dung EVO thuong
+WEBLT001,ASUS TUF Gaming F15 (2023) FX507VV,https://www.asus.com/laptops/for-gaming/tuf-gaming/asus-tuf-gaming-f15-2023/techspec/,MODEL_VARIANT_CHECK,"Cần kiểm tra SKU/part number, hình ảnh và quyền trước khi duyệt"
+WEBLT002,Apple MacBook Air 13 inch M4 (2025),https://support.apple.com/vi-vn/122209,MODEL_FAMILY,"Cần kiểm tra SKU/part number, hình ảnh và quyền trước khi duyệt"
+WEBLT003,Apple MacBook Air 15 inch M4 (2025),https://support.apple.com/vi-vn/122210,MODEL_FAMILY,"Cần kiểm tra SKU/part number, hình ảnh và quyền trước khi duyệt"
+WEBLT004,Dell Inspiron 15 3530,https://www.dell.com/en-us/shop/laptops/spd/inspiron-15-3530-laptop,MODEL_FAMILY,"Cần kiểm tra SKU/part number, hình ảnh và quyền trước khi duyệt"
+WEBSSD001,Samsung 990 EVO Plus 1TB MZ-V9S1T0BW,https://www.samsung.com/vn/memory-storage/nvme-ssd/990-evo-plus-1tb-nvme-pcie-gen-4-mz-v9s1t0bw/,EXACT_MODEL,"Cần kiểm tra SKU/part number, hình ảnh và quyền trước khi duyệt"
+WEBSSD002,Kingston KC3000 PCIe 4.0 NVMe M.2,https://www.kingston.com/vn/ssd/kc3000-nvme-m2-solid-state-drive,MODEL_FAMILY,"Cần kiểm tra SKU/part number, hình ảnh và quyền trước khi duyệt"
+WEBRAM001,Corsair VENGEANCE 32GB (2x16GB) DDR5 6000 CL36 CMK32GX5M2B6000C36,https://www.corsair.com/ww/en/p/memory/cmk32gx5m2b6000c36/vengeance-32gb-2x16gb-ddr5-6000mhz-c36-memory-kit-cmk32gx5m2b6000c36,EXACT_MODEL,"Cần kiểm tra SKU/part number, hình ảnh và quyền trước khi duyệt"
+WEBRAM002,Kingston FURY Beast DDR4 16GB 3200MT/s,https://www.kingston.com/en/memory/gaming/kingston-fury-beast-ddr4-memory,MODEL_VARIANT_CHECK,"Cần kiểm tra SKU/part number, hình ảnh và quyền trước khi duyệt"
+WEBRAM003,Kingston FURY Beast DDR5,https://www.kingston.com/en/memory/gaming/kingston-fury-beast-ddr5-memory,MODEL_FAMILY,"Cần kiểm tra SKU/part number, hình ảnh và quyền trước khi duyệt"
+WEBMOU001,Logitech G502 X Wired,https://www.logitechg.com/vi-vn/shop/p/g502-x-wired-lightforce,EXACT_MODEL,"Cần kiểm tra SKU/part number, hình ảnh và quyền trước khi duyệt"
+WEBMOU002,Logitech G502 X LIGHTSPEED Wireless,https://www.logitechg.com/en-us/shop/p/g502-x-wireless-lightforce,EXACT_MODEL,"Cần kiểm tra SKU/part number, hình ảnh và quyền trước khi duyệt"
+WEBMOU003,Razer DeathAdder V3 Pro,https://www.razer.com/gaming-mice/razer-deathadder-v3-pro,EXACT_MODEL,"Cần kiểm tra SKU/part number, hình ảnh và quyền trước khi duyệt"
+WEBKEY001,Logitech G515 LIGHTSPEED TKL,https://www.logitechg.com/en-us/shop/p/g515-tkl-wireless-keyboard,EXACT_MODEL,"Cần kiểm tra SKU/part number, hình ảnh và quyền trước khi duyệt"
+WEBKEY002,Logitech G515 TKL Wired,https://www.logitechg.com/en-us/shop/p/g515-tkl-gaming-keyboard.920-012869,EXACT_MODEL,"Cần kiểm tra SKU/part number, hình ảnh và quyền trước khi duyệt"
+WEBKEY003,Razer BlackWidow V4 Pro,https://www.razer.com/newsroom/product-news/experience-ultimate-control-and-immersion-with-the-new-razer-blackwidow-v4-pro,MODEL_VARIANT_CHECK,"Cần kiểm tra SKU/part number, hình ảnh và quyền trước khi duyệt"
+WEBHDP001,Logitech PRO X 2 LIGHTSPEED,https://www.logitechg.com/en-us/shop/p/pro-x-2-wireless-headset,EXACT_MODEL,"Cần kiểm tra SKU/part number, hình ảnh và quyền trước khi duyệt"
+WEBHDP002,HyperX Cloud III,https://hyperx.com/blogs/press/hyperx-announces-cloud-iii-gaming-headset,MODEL_FAMILY,"Cần kiểm tra SKU/part number, hình ảnh và quyền trước khi duyệt"
+WEBMB001,MSI PRO B650M-A WIFI,https://vn.msi.com/Motherboard/PRO-B650M-A-WIFI/Specification,EXACT_MODEL,"Cần kiểm tra SKU/part number, hình ảnh và quyền trước khi duyệt"
+WEBMB002,ASUS PRIME B760M-A WIFI,https://www.asus.com/motherboards-components/motherboards/prime/prime-b760m-a-wifi/techspec/,EXACT_MODEL,"Cần kiểm tra SKU/part number, hình ảnh và quyền trước khi duyệt"
+WEBGPU001,MSI GeForce RTX 4060 VENTUS 2X BLACK 8G OC,https://vn.msi.com/Graphics-Card/GeForce-RTX-4060-VENTUS-2X-BLACK-8G-OC/Specification,EXACT_MODEL,"Cần kiểm tra SKU/part number, hình ảnh và quyền trước khi duyệt"
+WEBGPU002,ASUS Dual GeForce RTX 4060 OC 8GB DUAL-RTX4060-O8G,https://www.asus.com/motherboards-components/graphics-cards/dual/dual-rtx4060-o8g/techspec/,EXACT_MODEL,"Cần kiểm tra SKU/part number, hình ảnh và quyền trước khi duyệt"
+WEBMON001,LG UltraGear 27GR75Q-B 27 inch QHD 165Hz,https://www.lg.com/vn/man-hinh-may-tinh/man-hinh-gaming-ultragear/27gr75q-b/,EXACT_MODEL,"Cần kiểm tra SKU/part number, hình ảnh và quyền trước khi duyệt"
+WEBMON002,Samsung Odyssey G5 G50D 27 inch QHD 180Hz LS27DG502EEXXV,https://www.samsung.com/vn/monitors/gaming/odyssey-g5-g50d-27-inch-180hz-ips-qhd-ls27dg502eexxv/,EXACT_MODEL,"Cần kiểm tra SKU/part number, hình ảnh và quyền trước khi duyệt"
+WEBMON003,Samsung Odyssey G5 G55C 27 inch QHD 165Hz LS27CG552EEXXV,https://www.samsung.com/vn/monitors/gaming/odyssey-g5-g55c-27-inch-165hz-curved-qhd-ls27cg552eexxv/,EXACT_MODEL,"Cần kiểm tra SKU/part number, hình ảnh và quyền trước khi duyệt"
+WEBCPU001,AMD Ryzen 5 7600,https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-5-7600.html,EXACT_MODEL,"Cần kiểm tra SKU/part number, hình ảnh và quyền trước khi duyệt"
+WEBCPU002,AMD Ryzen 7 7700,https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-7-7700.html,EXACT_MODEL,"Cần kiểm tra SKU/part number, hình ảnh và quyền trước khi duyệt"
+WEBCPU003,Intel Core i5-14400,https://www.intel.com/content/www/us/en/products/sku/236788/intel-core-i5-processor-14400-20m-cache-up-to-4-70-ghz/specifications.html,EXACT_MODEL,"Cần kiểm tra SKU/part number, hình ảnh và quyền trước khi duyệt"
+WEBCPU004,Intel Core i5-14400F,https://www.intel.com/content/www/us/en/products/sku/236777/intel-core-i5-processor-14400f-20m-cache-up-to-4-70-ghz/specifications.html,EXACT_MODEL,"Cần kiểm tra SKU/part number, hình ảnh và quyền trước khi duyệt"

@@ -1,0 +1,7 @@
+SelfTest PASS: 19 assertions
+ProductImagesSelfTest PASS: four sources, URLs, licenses, no false SSD mapping
+BulkPhotoImportSelfTest PASS: exact SKU, gallery, corrupt, unknown, duplicate, no overwrite, provenance
+XLSX + order validation smoke PASS
+STATIC DATA CHECK PASS: products=12 customers=30 orders=100 details=128; revenue= 492460000 profit= 91290000
+STATIC DATA CHECK PASS: reference integrity, no negative stock, idempotent INSERT guards, no DROP
+NOTICE: SQL scripts have NOT been executed against SQL Server.

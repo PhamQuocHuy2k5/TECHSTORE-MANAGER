@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+mkdir -p build/v36-classes
+javac -encoding UTF-8 -d build/v36-classes src/main/java/vn/techstore/*.java src/test/java/vn/techstore/V36SelfTest.java
+java -Djava.awt.headless=true -cp build/v36-classes vn.techstore.V36SelfTest

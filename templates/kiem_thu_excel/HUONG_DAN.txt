@@ -1,0 +1,7 @@
+TECHSTORE V5.7.2 | 4 bộ kiểm thử Excel, A–D, 7 hạng mục/bộ (28 file, 140 dòng).
+Chỉ sử dụng trên cơ sở dữ liệu thử nghiệm TechStoreManagerDemo hoặc database Demo/Test/Sandbox riêng; sao lưu trước khi ghi. Các file QA26 là dữ liệu giả lập, không sử dụng trong doanh nghiệp thật. Mã THUC_TE ở file sản phẩm là cờ nghiệp vụ cần thiết để thử nhập kho vận hành trong CSDL thử nghiệm, không phải chứng nhận nguồn hàng thực tế.
+
+Mỗi bộ nhập lần lượt:
+1 DANH_MUC, 2 THUONG_HIEU, 3 NHA_CUNG_CAP, 4 KHACH_HANG, 5 SAN_PHAM, 6 PHIEU_NHAP, 7 DON_HANG.
+Sản phẩm và nhà cung cấp: ở trang trình diễn, chuyển qua quản lý vận hành để thấy nút nhập Excel. Phiếu nhập kho: chọn nguồn vận hành, Áp dụng, Nhập Excel. Đơn hàng: nhập sau khi chạy START_TECHSTORE_DEMO.bat thành công; mã M26KH và SKU trong file cần tồn tại. Đơn thử có ngày 31/12/2026 và số lượng nhỏ; hệ thống sẽ từ chối nếu tồn kho không đủ. Khách hàng QA26 trong file khách hàng phục vụ thử CRUD, không dùng làm khách DEMO của đơn thử.
+Chỉ chọn file của đúng hạng mục, giữ nguyên tên cột, không bật ghi đè khi thử lại. Mỗi bộ có mã riêng. Khi nhập lại, mã có sẵn được bỏ qua theo quy tắc importer. Sau khi thử phiếu nhập, kiểm tra nguồn vận hành; sau khi thử đơn, kiểm tra nguồn Trình diễn 2026. Không có ảnh sản phẩm.

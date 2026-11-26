@@ -1,0 +1,15 @@
+PASS XLSX product rows
+PASS XLSX code
+PASS XLSX photo names
+PASS XLSX number
+PASS UTF8 BOM CSV
+PASS reject input: xu?t hi?n nhi?u l?n
+PASS reject input: kh?ng kh?p m?
+PASS ZIP product rows
+PASS ZIP photo extracted
+PASS image copy exact SKU
+PASS photo stored locally
+PASS origin warning persisted
+PASS no overwrite existing photo
+PASS reject input: kh?ng an to?n
+PASS 14 OFFLINE TESTS

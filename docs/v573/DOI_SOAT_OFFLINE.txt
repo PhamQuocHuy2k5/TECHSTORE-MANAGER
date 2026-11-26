@@ -1,0 +1,41 @@
+PASS: Unique ('MaDon',) (12000)
+PASS: Unique ('MaDon', 'MaSP') (32621)
+PASS: Unique ('MaPhieu',) (1574)
+PASS: Unique ('MaKH',) (3000)
+PASS: Unique ('MaSP',) (128)
+PASS: Order/customer references, date, status and source
+PASS: Detail foreign keys, quantity and monetary constraints
+PASS: Every order has details
+PASS: Receipt references, source and opening period
+PASS: 365 days, 12 months, 4 quarters
+PASS: 46720 SKU/day balances, no negative closing stock
+PASS: Month 01 independently reconciles all 8 metrics
+PASS: Month 02 independently reconciles all 8 metrics
+PASS: Month 03 independently reconciles all 8 metrics
+PASS: Month 04 independently reconciles all 8 metrics
+PASS: Month 05 independently reconciles all 8 metrics
+PASS: Month 06 independently reconciles all 8 metrics
+PASS: Month 07 independently reconciles all 8 metrics
+PASS: Month 08 independently reconciles all 8 metrics
+PASS: Month 09 independently reconciles all 8 metrics
+PASS: Month 10 independently reconciles all 8 metrics
+PASS: Month 11 independently reconciles all 8 metrics
+PASS: Month 12 independently reconciles all 8 metrics
+Workbook sheets: ['Theo tháng', 'Top sản phẩm', 'Theo danh mục', 'Theo thương hiệu', 'Nhập xuất tồn', 'Theo quý', 'Tình trạng tồn', 'Top tồn kho', 'Tổng quan', 'Phân tích biểu đồ']
+Monthly headers: ['Tháng', 'Doanh thu', 'Giá vốn', 'Lãi gộp', 'Đơn', 'SL']
+PASS: Excel month 01: revenue, COGS, profit, order count, units
+PASS: Excel month 02: revenue, COGS, profit, order count, units
+PASS: Excel month 03: revenue, COGS, profit, order count, units
+PASS: Excel month 04: revenue, COGS, profit, order count, units
+PASS: Excel month 05: revenue, COGS, profit, order count, units
+PASS: Excel month 06: revenue, COGS, profit, order count, units
+PASS: Excel month 07: revenue, COGS, profit, order count, units
+PASS: Excel month 08: revenue, COGS, profit, order count, units
+PASS: Excel month 09: revenue, COGS, profit, order count, units
+PASS: Excel month 10: revenue, COGS, profit, order count, units
+PASS: Excel month 11: revenue, COGS, profit, order count, units
+PASS: Excel month 12: revenue, COGS, profit, order count, units
+PASS: 18 Excel native charts present
+PASS: 18 chart pairs of source ranges reference chart data sheet
+TOTAL {'SoDon': 12000, 'ChiTiet': 32621, 'SLBan': 69211, 'DoanhThuMoPhong': 161177958100, 'GiaVonMoPhong': 132079899900, 'LaiGopMoPhong': 29098058200, 'NhapKho': 71652} Opening 2695 Ending 5136 zero 10 low 20
+37 independent offline checks passed; live SQL not tested.

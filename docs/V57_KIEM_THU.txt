@@ -1,0 +1,86 @@
+V5.7 — TEST RESULTS (Linux / Java 21, offline only)
+Full production source javac compilation: PASS.
+Maven package, SQL Server transaction/DDL, Windows launcher, GUI with live SQL, performance benchmarks: NOT RUN.
+Fresh catalog-based plan below; existing rows preserved, so actual SQL totals may differ.
+PASS: 128 bundled reference SKUs
+PASS: Unique order/line keys, deterministic baskets, positive quantities and valid money
+PASS: 12,000 completed orders
+PASS: 365 days across all 12 months
+PASS: High customer diversity (3000 buyers)
+PASS: No negative SKU/month closing balances; receipts on first day precede sales
+PASS: Re-running stock calculation adds zero when inputs unchanged
+PASS: Out-of-stock, low-stock and overstock cases
+PASS: Month 1 reconciles
+PASS: Month 2 reconciles
+PASS: Month 3 reconciles
+PASS: Month 4 reconciles
+PASS: Month 5 reconciles
+PASS: Month 6 reconciles
+PASS: Month 7 reconciles
+PASS: Month 8 reconciles
+PASS: Month 9 reconciles
+PASS: Month 10 reconciles
+PASS: Month 11 reconciles
+PASS: Month 12 reconciles
+TOTAL: orders=12000 lines=32621 buyers=3000 customers=3000 categories=13 brands=13 receipts=1461 opening=113 units=69211 revenue=161177958100 cost=132079899900 gross_profit=29098058200 stock_end=5136 zero=10 low=20 high=10
+OFFLINE PLAN: 20 checks PASS; no live SQL or Windows test.
+PASS: Template is bundled: MAU_DANH_MUC.xlsx
+PASS: Headers valid: CATEGORIES
+PASS: Template is bundled: MAU_THUONG_HIEU.xlsx
+PASS: Headers valid: BRANDS
+PASS: Template is bundled: MAU_NHA_CUNG_CAP.xlsx
+PASS: Headers valid: SUPPLIERS
+PASS: Template is bundled: MAU_KHACH_HANG.xlsx
+PASS: Headers valid: CUSTOMERS
+PASS: Template is bundled: MAU_PHIEU_NHAP.xlsx
+PASS: Headers valid: RECEIPTS
+PASS: Template is bundled: MAU_DON_HANG_DEMO.xlsx
+PASS: Headers valid: DEMO_ORDERS
+PASS: Category sample: 12 names
+PASS: Brand sample: 12 names
+PASS: Reject quantity 0
+PASS: Reject negative price
+PASS: Reject invalid SQL-safe code
+PASS: Receipt requires a stable ID
+PASS: Reject historical year in 2026 DEMO template
+PASS: 2026 demo has 12000 planned orders
+PASS: Month 1 has planned simulated orders
+PASS: Month 2 has planned simulated orders
+PASS: Month 3 has planned simulated orders
+PASS: Month 4 has planned simulated orders
+PASS: Month 5 has planned simulated orders
+PASS: Month 6 has planned simulated orders
+PASS: Month 7 has planned simulated orders
+PASS: Month 8 has planned simulated orders
+PASS: Month 9 has planned simulated orders
+PASS: Month 10 has planned simulated orders
+PASS: Month 11 has planned simulated orders
+PASS: Month 12 has planned simulated orders
+PASS: December 2026 is simulated, not actual sales
+PASS: Receipt CSV accepted
+PASS: Reject repeated receipt ID in same import
+PASS: Multi-line simulated order accepted
+PASS: Reject inconsistent customer on same order
+V5.5 BULK IMPORT OFFLINE: 37/37 PASS; SQL Server integration unverified.
+PASS: 12000 synthetic orders in 2026 across the year
+PASS: Month 1 contains simulated orders
+PASS: Month 2 contains simulated orders
+PASS: Month 3 contains simulated orders
+PASS: Month 4 contains simulated orders
+PASS: Month 5 contains simulated orders
+PASS: Month 6 contains simulated orders
+PASS: Month 7 contains simulated orders
+PASS: Month 8 contains simulated orders
+PASS: Month 9 contains simulated orders
+PASS: Month 10 contains simulated orders
+PASS: Month 11 contains simulated orders
+PASS: Month 12 contains simulated orders
+PASS: No accidental date outside 2026
+PASS: Synthetically priced models nonzero
+PASS: Synthetic components have example prices
+PASS: Vertical scrollbar visible on 560px window
+PASS: Workspace avoids a horizontal scrollbar
+PASS: Dashboard scroll can reach lower content
+PASS: Mouse wheel scrolling enabled
+V56 offline UI + DEMO plan: COMPLETE
+V4.1 offline contract & arithmetic PASS 24/24 (SQL Server integration NOT run)

@@ -1,0 +1,121 @@
+expected,question
+REVENUE,Doanh thu hôm nay bao nhiêu
+REVENUE,Lợi nhuận tháng này thế nào
+REVENUE,Lãi gộp tháng trước
+REVENUE,Đơn hàng hoàn thành quý này
+REVENUE,Giá vốn bán hàng theo năm
+REVENUE,So sánh doanh số tháng 8 và tháng 9
+REVENUE,Doanh thu 7 ngày qua
+REVENUE,Tỷ lệ lợi nhuận gộp theo năm
+REVENUE,Tháng này bán ra được bao nhiêu tiền
+REVENUE,Tổng tiền các đơn hàng
+REVENUE,Cho biết doanh thu cuối tuần
+REVENUE,Lợi nhuận gộp của cửa hàng
+REVENUE,Tổng doanh thu tháng 10
+REVENUE,Bao nhiêu đơn hàng trong năm
+REVENUE,Tình hình doanh số quý 4
+TOP,Top 5 sản phẩm bán chạy
+TOP,Hàng nào bán nhiều nhất
+TOP,Cho tôi top sản phẩm trong tháng
+TOP,Top 10 theo số lượng bán
+TOP,Liệt kê mặt hàng bán chạy
+TOP,Sản phẩm bán nhiều tuần trước
+TOP,Top doanh thu các sản phẩm
+TOP,Top 3 mẫu chuột được bán
+TOP,Thống kê hàng bán chạy nhất
+TOP,Các sản phẩm top đầu
+TOP,Top bán chạy của quý
+TOP,Sản phẩm nào bán nhiều ngày qua
+TOP,Cho xem top 5 theo tháng
+TOP,Danh sách sản phẩm bán chạy
+TOP,Hàng nào bán nhiều nhất trong năm
+INVENTORY,Còn bao nhiêu hàng tồn kho
+INVENTORY,Sản phẩm nào sắp hết
+INVENTORY,Mặt hàng hết hàng
+INVENTORY,Tình trạng kho hiện tại
+INVENTORY,Tồn kho của sản phẩm
+INVENTORY,SKU nào có tồn kho thấp
+INVENTORY,Liệt kê hàng sắp hết
+INVENTORY,Cửa hàng còn bao nhiêu hàng
+INVENTORY,Số lượng hàng trong kho
+INVENTORY,Kiểm tra tồn kho theo SKU
+INVENTORY,Các sản phẩm hết hàng
+INVENTORY,Tồn kho còn bao nhiêu
+INVENTORY,Hàng nào có nguy cơ sắp hết
+INVENTORY,Danh sách tồn kho
+INVENTORY,Cho xem các mã có tồn kho
+RESTOCK,Nên nhập sản phẩm nào
+RESTOCK,Dự báo nhu cầu tuần sau
+RESTOCK,Ưu tiên nhập hàng theo tồn
+RESTOCK,Hãy gợi ý nhập thêm chuột
+RESTOCK,Mặt hàng nào nên nhập thêm
+RESTOCK,Bao nhiêu hàng nên nhập
+RESTOCK,Dự báo thiếu hàng tuần tới
+RESTOCK,Đặt hàng thêm sản phẩm nào
+RESTOCK,Ưu tiên nhập nhóm RAM
+RESTOCK,Nhu cầu dự báo tháng sau
+RESTOCK,Dự báo nhu cầu phụ kiện
+RESTOCK,Nên nhập thêm SSD không
+RESTOCK,Gợi ý số lượng nhập thêm
+RESTOCK,Có nên nhập thêm hàng không
+RESTOCK,Ưu tiên nhập hàng nào
+MARKETING,Chiến dịch marketing hàng tồn
+MARKETING,Khuyến mãi cho chuột bán chậm
+MARKETING,Hàng nào cần đẩy tồn
+MARKETING,Sản phẩm bán chậm cần marketing
+MARKETING,Đề xuất giảm giá
+MARKETING,Lập kế hoạch marketing tuần sau
+MARKETING,Gợi ý combo hàng tồn
+MARKETING,Chiến dịch quảng bá hàng bán chậm
+MARKETING,Sản phẩm nào nên khuyến mãi
+MARKETING,Nên đẩy tồn kho sản phẩm nào
+MARKETING,Chạy marketing cho RAM
+MARKETING,Có cần giảm giá sản phẩm tồn lâu
+MARKETING,Tạo ý tưởng chiến dịch
+MARKETING,Đề xuất marketing danh mục
+MARKETING,Chiến dịch giảm giá cuối năm
+AGE,Khách theo nhóm tuổi
+AGE,Độ tuổi khách hàng
+AGE,Nhóm khách trẻ mua gì
+AGE,Phân tích khách theo tuổi
+AGE,Tuổi người mua phổ biến
+AGE,Nhóm tuổi 18 đến 24 thích gì
+AGE,Các nhóm tuổi mua nhiều nhất
+AGE,Khách hàng độ tuổi nào mua RAM
+AGE,Thống kê theo nhóm tuổi
+AGE,Phân tích độ tuổi người mua
+AGE,Khách trẻ quan tâm danh mục nào
+AGE,Nhóm tuổi nào mua laptop
+AGE,Tỷ lệ khách theo tuổi
+AGE,Thống kê tuổi khách
+AGE,Thông tin nhóm tuổi khách hàng
+PRODUCTS,Có bao nhiêu sản phẩm
+PRODUCTS,Danh mục đang có
+PRODUCTS,Danh sách thương hiệu
+PRODUCTS,Cho xem SKU
+PRODUCTS,Thống kê số sản phẩm
+PRODUCTS,Các danh mục hiện có
+PRODUCTS,Sản phẩm đang kinh doanh
+PRODUCTS,Số SKU hoạt động
+PRODUCTS,Tôi cần xem thương hiệu
+PRODUCTS,Thông tin danh mục của cửa hàng
+PRODUCTS,SKU có trong hệ thống
+PRODUCTS,Danh sách sản phẩm
+PRODUCTS,Thương hiệu nào đã thêm
+PRODUCTS,Các sản phẩm đang bán
+PRODUCTS,Cửa hàng có những danh mục nào
+REPORTS,Lập lịch báo cáo
+REPORTS,Xuất báo cáo định kỳ
+REPORTS,Báo cáo tự động gửi lúc nào
+REPORTS,Cho biết cách lập lịch
+REPORTS,Xuất báo cáo tháng tự động
+REPORTS,Lập lịch hàng tuần
+REPORTS,Cấu hình báo cáo tự động
+REPORTS,Tạo báo cáo định kỳ
+REPORTS,Tôi muốn xuất báo cáo
+REPORTS,Cách bật lịch xuất báo cáo
+REPORTS,Đổi giờ lập lịch
+REPORTS,Tự động xuất báo cáo quý
+REPORTS,Hướng dẫn xuất báo cáo
+REPORTS,Báo cáo định kỳ theo năm
+REPORTS,Cho biết lịch xuất báo cáo

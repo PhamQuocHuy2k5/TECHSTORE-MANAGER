@@ -1,0 +1,63 @@
+TECHSTORE V5.3 / JAVA21 OFFLINE VERIFICATION (2026-11-25)
+Java compiler:
+openjdk version "21.0.12.1" 2026-08-18
+OpenJDK Runtime Environment (build 21.0.12.1+1-1-deb13u1-Debian)
+OpenJDK 64-Bit Server VM (build 21.0.12.1+1-1-deb13u1-Debian, mixed mode, sharing)
+
+[1] javac --release 21 (all 28 main source files)
+Note: src/main/java/vn/techstore/Main.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+[2] javac all non-JUnit plain Java smoke tests
+[3] V5.3 catalog smoke
+PASS 128 SKU in JAR bundled CSV
+PASS unique SKU
+PASS DEMO labels / no active sales
+PASS no fabricated prices or stock
+PASS product source URLs recorded
+PASS no unverified images bundled
+PASS Excel workbook really contains 128 importable data rows
+PASS first workbook SKU
+PASS last workbook DEMO source type
+PASS correct bundled catalog count
+V5.3 CATALOG OFFLINE TESTS: 10/10 PASS; SQL commit NOT tested here
+[4] V3.1 import smoke
+PASS XLSX product rows
+PASS XLSX code
+PASS XLSX photo names
+PASS XLSX number
+PASS UTF8 BOM CSV
+PASS reject input: xu?t hi?n nhi?u l?n
+PASS reject input: kh?ng kh?p m?
+PASS ZIP product rows
+PASS ZIP photo extracted
+PASS image copy exact SKU
+PASS photo stored locally
+PASS origin warning persisted
+PASS no overwrite existing photo
+PASS reject input: kh?ng an to?n
+PASS 14 OFFLINE TESTS
+[5] V5.1 regression smoke
+PASS invoice correct total
+PASS HTML escape customer
+PASS HTML escape product
+PASS not a tax invoice
+PASS browser print support
+PASS no empty invoice
+PASS invalid quantity
+PASS negative price
+PASS receipt exported to HTML
+PASS path traversal rejected
+PASS reference catalog contains 128 candidates
+PASS catalog visibly distinguishes DEMO and real records
+PASS operational product stock excludes synthetic sales
+PASS operational stock excludes historic SKUs
+PASS explicit verified re-import can reclassify an existing SKU
+PASS legacy SKU not automatically official
+PASS unapproved photo flagged
+PASS approved image not proof of physical stock
+PASS cart normalization
+PASS negative cart rejected
+V5.1 OFFLINE RELEASE TESTS: 20/20 PASS; SQL Server not contacted
+[6] V4.1 regression smoke
+V4.1 offline contract & arithmetic PASS 24/24 (SQL Server integration NOT run)
+DONE: 10 + 14 + 20 + 24 = 68 offline checks passed. SQL Server/JDBC not contacted.

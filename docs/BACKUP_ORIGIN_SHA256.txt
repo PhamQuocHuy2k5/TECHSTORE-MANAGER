@@ -1,0 +1,3 @@
+BẢN GỐC V1.0 GIỮ NGUYÊN Ở NGOÀI THƯ MỤC NÀY
+b5097d58819ac5a804fc0a2cd2bda16af96a11d5aad69a3b4baee506dbd83dff  TechStoreManager_JavaDesktop_Source_SQLServer.zip
+LƯU Ý: Các SQL script bản V2 không tự động xóa bảng nhưng vẫn phải sao lưu database trước khi áp dụng migration.

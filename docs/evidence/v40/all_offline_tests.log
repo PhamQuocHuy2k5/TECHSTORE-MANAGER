@@ -1,0 +1,63 @@
+========== TEST_OFFLINE.sh ==========
+SelfTest PASS: 19 assertions
+========== TEST_V3.sh ==========
+SelfTest PASS: 19 assertions
+ProductImagesSelfTest PASS: four sources, URLs, licenses, no false SSD mapping
+BulkPhotoImportSelfTest PASS: exact SKU, gallery, corrupt, unknown, duplicate, no overwrite, provenance
+XLSX + order validation smoke PASS
+STATIC DATA CHECK PASS: products=12 customers=30 orders=100 details=128; revenue= 492460000 profit= 91290000
+STATIC DATA CHECK PASS: reference integrity, no negative stock, idempotent INSERT guards, no DROP
+NOTICE: SQL scripts have NOT been executed against SQL Server.
+========== TEST_IMPORT_V31.sh ==========
+PASS XLSX product rows
+PASS XLSX code
+PASS XLSX photo names
+PASS XLSX number
+PASS UTF8 BOM CSV
+PASS reject input: xu?t hi?n nhi?u l?n
+PASS reject input: kh?ng kh?p m?
+PASS ZIP product rows
+PASS ZIP photo extracted
+PASS image copy exact SKU
+PASS photo stored locally
+PASS origin warning persisted
+PASS no overwrite existing photo
+PASS reject input: kh?ng an to?n
+PASS 14 OFFLINE TESTS
+========== TEST_BULK_IMAGES.sh ==========
+BulkPhotoImportSelfTest PASS: exact SKU, gallery, corrupt, unknown, duplicate, no overwrite, provenance
+========== TEST_V32.sh ==========
+V3.2 pure-period + inventory adviser checks: 26 PASS
+========== TEST_V33.sh ==========
+V3.3 Market intelligence pure/offline: 37 PASS
+========== TEST_V34.sh ==========
+V34 OFFLINE SELF TEST PASS 21/21
+========== TEST_V35.sh ==========
+V35 OFFLINE SELF TEST PASS 27/27
+========== TEST_V36.sh ==========
+V3.6 PRO OFFLINE TEST PASS 28/28
+========== TEST_V40.sh ==========
+V4.0 ForecastEvaluation tests PASS 12/12
+========== TEST_CHAT_V40.sh ==========
+V4.0 INTENT benchmark 120/120 (100.0%), FAIL 0; SQL/LLM answers NOT tested
+========== PYTHON PYTEST ==========
+......                                                                   [100%]
+6 passed in 1.86s
+========== ML TRAIN ==========
+SOURCE DEMO records 128 SKUs 12 days 312
+TRAIN/VALIDATION/TEST 2220 576 612
+BEST_VALIDATION random_forest
+           model      split      mae     rmse       wape
+           naive validation 0.104167 0.399653 193.548387
+  seasonal_naive validation 0.100694 0.390868 187.096774
+moving_average_7 validation 0.102431 0.300050 190.322581
+weighted_average validation 0.102096 0.292989 189.700461
+   random_forest validation 0.100004 0.282387 185.814066
+           naive       test 0.093137 0.368267 190.000000
+  seasonal_naive       test 0.096405 0.372678 196.666667
+moving_average_7       test 0.092904 0.282073 189.523810
+weighted_average       test 0.095950 0.275605 195.738095
+   random_forest       test 0.099674 0.268483 203.335291
+a96b365fd65f96fc6695aefa4d09f19e85d0b9d534a4d2602cce8db13e531fff  ml/results/metrics.csv
+3d8028137f6499b603dee99131eec176a990826e389ab4d70250c29eeb1672c1  ml/results/forecast_metadata.json
+ALL_OFFLINE_TESTS_COMPLETE (SQL/WINDOWS/MAVEN NOT TESTED)

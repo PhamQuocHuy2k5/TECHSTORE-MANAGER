@@ -1,0 +1,23 @@
+18/18 offline test suites passed on Java 21 Linux.
+BulkPhotoImportSelfTest: PASS  /  ['BulkPhotoImportSelfTest PASS: exact SKU, gallery, corrupt, unknown, duplicate, no overwrite, provenance']
+ProductBatchImportSelfTest: PASS  /  ['PASS 14 OFFLINE TESTS']
+ProductImagesSelfTest: PASS  /  ['ProductImagesSelfTest PASS: four sources, URLs, licenses, no false SSD mapping']
+SelfTest: PASS  /  ['SelfTest PASS: 19 assertions']
+SqlAutoConnectSelfTest: PASS  /  ['[PASS] SQL auto connection config: 8/8 tests (offline)']
+V32SelfTest: PASS  /  ['V3.2 pure-period + inventory adviser checks: 26 PASS']
+V33SelfTest: PASS  /  ['V3.3 Market intelligence pure/offline: 37 PASS']
+V34SelfTest: PASS  /  ['V34 OFFLINE SELF TEST PASS 21/21']
+V35SelfTest: PASS  /  ['V35 OFFLINE SELF TEST PASS 27/27']
+V36SelfTest: PASS  /  ['V3.6 PRO OFFLINE TEST PASS 28/28']
+V3SelfTest: PASS  /  ['XLSX + order validation smoke PASS']
+V40SelfTest: PASS  /  ['V4.0 ForecastEvaluation tests PASS 12/12']
+V41SelfTest: PASS  /  ['V4.1 offline contract & arithmetic PASS 24/24 (SQL Server integration NOT run)']
+V51PremiumSelfTest: PASS  /  ['V5.1 OFFLINE RELEASE TESTS: 20/20 PASS; SQL Server not contacted']
+V53CatalogSelfTest: PASS  /  ['V5.3 CATALOG OFFLINE TESTS: 10/10 PASS; SQL commit NOT tested here']
+V54ArtworkSelfTest: PASS  /  ['V54 OFFLINE ARTWORK PASS: 14 renders, 13 categories. Not product/model images.']
+V5OperationalGateSelfTest: PASS  /  ['V5 operational gate: 9/9 PASS']
+WebCatalogImportSelfTest: PASS  /  ['PASS catalog import TECHSTORE_WEB_CATALOG_KIEM_DUYET.xlsx; rows=28; categories=10 brands=13']
+
+SQL Server (real): NOT TESTED
+Windows app with FlatLaf: NOT TESTED
+Maven clean package: NOT TESTED

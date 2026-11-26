@@ -1,0 +1,17 @@
+[PASS] dashboard: operational by default
+[PASS] period reports: operational by default
+[PASS] market: operational by default
+[PASS] inventory pro: operational by default
+[PASS] orders list excludes synthetic
+[PASS] customers list excludes synthetic
+[PASS] new POS order is operational
+[PASS] new customers are operational
+[PASS] new products are operational
+[PASS] inventory AI excludes synthetic
+[PASS] reports disabled until user opts in
+[PASS] legacy seeding launch disabled
+[PASS] new release launcher exists
+[PASS] photo approval gate exists
+[PASS] 40 candidate product references (not photos)
+[PASS] unique SKU photo references
+V5 OFFLINE AUDIT 16 / 16

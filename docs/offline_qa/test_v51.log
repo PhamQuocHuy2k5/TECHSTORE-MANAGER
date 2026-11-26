@@ -1,0 +1,21 @@
+PASS invoice correct total
+PASS HTML escape customer
+PASS HTML escape product
+PASS not a tax invoice
+PASS browser print support
+PASS no empty invoice
+PASS invalid quantity
+PASS negative price
+PASS receipt exported to HTML
+PASS path traversal rejected
+PASS reference catalog contains 128 candidates
+PASS operational catalog excludes historic products
+PASS operational product stock excludes synthetic sales
+PASS operational stock excludes historic SKUs
+PASS explicit verified re-import can reclassify an existing SKU
+PASS legacy SKU not automatically official
+PASS unapproved photo flagged
+PASS approved image not proof of physical stock
+PASS cart normalization
+PASS negative cart rejected
+V5.1 OFFLINE RELEASE TESTS: 20/20 PASS; SQL Server not contacted
