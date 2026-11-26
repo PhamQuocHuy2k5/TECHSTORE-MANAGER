@@ -135,3 +135,48 @@ Gói ZIP gồm code, migration, seed, logo, tài liệu, test. PDF kỹ thuật 
 ## UPDATE V4.1 – Reliability Gate / Nhật ký kho
 
 Xem hướng dẫn mới tại [`README_V41.md`](README_V41.md). Bắt buộc **sao lưu và dừng mọi thao tác ghi** trước khi chạy `database/09-v41-inventory-ledger.sql`; sau đó chạy `10-v41-verify-ledger-READ_ONLY.sql` và `11-v41-smoke-ROLLBACK.sql` (thử nghiệm có rollback). Tính năng mới nằm trong sidebar **Nhật ký & đối chiếu**. Chưa có bằng chứng nghiệm thu SQL Server trên Windows.
+
+
+
+<!-- PROJECT-OVERVIEW-START -->
+
+## Professional Project Overview
+
+### TECHSTORE MANAGER
+
+TECHSTORE MANAGER is a desktop application designed to support the management of computer hardware, electronic components and technology retail stores.
+
+### Core Business Modules
+- Product and SKU management
+- Category and brand management
+- Customer and supplier management
+- Employee management
+- Sales and order processing
+- Warehouse and inventory operations
+- Excel data import and reporting
+
+### Intelligent Management Modules
+- Smart Warehouse PRO
+- AI Inventory
+- AI Business Analytics
+- Management Assistant
+
+### Business Intelligence
+- Revenue analysis
+- Inventory performance
+- Fast-moving and slow-moving products
+- Customer analytics
+- Inventory replenishment recommendations
+- Marketing decision support
+- Excel and PDF reporting
+
+### Technology Stack
+Java 21, Java Swing, FlatLaf, JDBC, Microsoft SQL Server and Apache Maven.
+
+### Project Value
+Connects traditional retail management with data analytics and business decision support.
+
+### Data Transparency
+Simulated business data is used for academic testing and demonstration.
+
+<!-- PROJECT-OVERVIEW-END -->
